@@ -33,9 +33,10 @@ WHY BETTER: In the JS implementation, many errors have to be checked for multipl
 
 ## Legend
 * ERROR - Duplicate Legend: Happens when the user tries to define a legend that already exists
-* ERROR - Legend: Happens when the users uses a mix of 'and' and 'or' in the legend definition
+* ERROR - Invalid Legend: Happens when the users uses a mix of 'and' and 'or' in the legend definition
 * ERROR - Undefined Object: Happens when the user references an object that doesn't exist in the legend values
 * ERROR - No Player: No object named player detected (only happens if it is also not defined in OBJECT)
+* ERROR - Invalid Reference: Happens when a user attempts to use a reference that cannot be used in this type of legend (such as aggregate in combined or vice versa) 
 
 * WARN  - Self Definition: A legend has the same name as the object it defines
 
