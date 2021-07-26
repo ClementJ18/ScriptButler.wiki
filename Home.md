@@ -9,6 +9,8 @@ WHY WORSE: Manual parsing allows for relevant error messages all the way, a help
 # Static Checker
 Things are checked in the sequential order in which they appear below, this is necessary as some errors only happens if a specific set of things is missing from MULTIPLE sections.
 
+Philosophy: If we run into an error, we keep checking other issues anyways even if it makes the game unplayable. We assume that the game is unplayable even if there is a single error, so accidentally causing a few more to provide a more thorough check won't make that much difference.
+
 WHY BETTER: In the JS implementation, many errors have to be checked for multiple times
 
 ## Game
