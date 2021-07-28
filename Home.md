@@ -46,6 +46,7 @@ WHY BETTER: In the JS implementation, many errors have to be checked for multipl
 * WARN  - Self Definition: A legend has the same name as the object it defines
 
 ## Sound
+* 
 
 ## Layers
 * ERROR - Undefined Object: Object (or reference) in layer is not defined
