@@ -62,6 +62,14 @@ WHY BETTER: In the JS implementation, many errors have to be checked for multipl
 ## Conditions
 * WARN  - No Conditions: No conditions have been defined
 
+I've discovered that the error checking in the javascript implementation is not very good, it doesn't seem to raise any error besides checking that we don't use combinations and that keywords/objects are valid. I think this can be an area in which the rascal implementation severely improve. In my testing, I grew quite frustrated trying to generate bad code for my type checker to pick up on since it seemed that everything would work as long as it was valid even when it resulted in games that could not be won or games that could be won without doing anything.
+
+```
+All Crate on Target
+No Crate
+```
+Win conditions that require both that there be some crates on the level and no crates, which raises no error.
+
 ## Level
 * ERROR - Invalid Level Length: All lines of the level must be the same length
 * ERROR - Undefined Object: Object (or reference) in level not defined
