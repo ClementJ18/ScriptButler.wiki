@@ -24,7 +24,6 @@ WHY BETTER: In the JS implementation, many errors have to be checked for multipl
 * ERROR - Invalid Palette: Color palette not found
 * ERROR - Invalid Color: Keyword expected color argument
 
-
 ## Object
 * ERROR - Existing Legend
 * ERROR - Duplicate Object: Duplicate object name
@@ -57,6 +56,8 @@ WHY BETTER: In the JS implementation, many errors have to be checked for multipl
 * WARN  - Duplicate in Layer: Object defined in multiple layers
 
 ## Rules
+Rules are quite complex to parse and as such the syntax is very strict, this means a lot of simple errors will cause a SyntaxError rather than more helpful generated one.
+
 Currently missing:
 * Loops
 
