@@ -57,7 +57,8 @@ WHY BETTER: In the JS implementation, many errors have to be checked for multipl
 * WARN  - Duplicate in Layer: Object defined in multiple layers
 
 ## Rules
-*
+Currently missing:
+* Loops
 
 ## Conditions
 * WARN  - No Conditions: No conditions have been defined
