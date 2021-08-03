@@ -57,3 +57,5 @@ And then there is also the questions of horizontal/vertical matching, is it chea
 Basically, I want to avoid creating a system exactly like PuzzleScript because, while it works, it is also complex if not complicated. 
 
 TL;DR: I have a lot of questions and very few answers...
+
+PS. Funnily enough it seems that Puzzlescript's current implementation also makes use of meta programming, writing custom functions for rule matches: https://github.com/increpare/PuzzleScript/blob/2ba5ea9d699b9023cd1adc82dc21b33d70e755d7/src/js/engine.js#L1295
