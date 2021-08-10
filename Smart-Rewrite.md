@@ -61,3 +61,19 @@ TL;DR: I have a lot of questions and very few answers...
 PS. Funnily enough it seems that Puzzlescript's current implementation also makes use of meta programming, writing custom functions for rule matches: https://github.com/increpare/PuzzleScript/blob/2ba5ea9d699b9023cd1adc82dc21b33d70e755d7/src/js/engine.js#L1295
 
 I am confusion
+
+## Update
+I have finally had time to talk with Riemer and we have come up with a solution. I had previously caught a brief glimpse of a rascal concept called list patterns and we think it may be the solution to our problem. This allows us to pattern match a list of pixel.
+
+```
+[ >  Player | Crate ] -> [  >  Player | > Crate  ]
+
+[*before, \moving_player("player", legend0, direction0), object("crate", legend1), *after]
+->
+before + [moving_player("player", legend0, direction0), moving_object("crate", legend1, direction0)] + after
+```
+
+The rule above matches to 
+```
+[transparent("trans", "."), transparent("trans", "."), moving_player("player", "p", "left"), object("crate", "c"), transparent("trans", ".")]
+```
